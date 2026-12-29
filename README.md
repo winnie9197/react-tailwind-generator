@@ -1,6 +1,4 @@
 # React-Tailwind Generator with LLM
-
-v1
 - Added prompt to generate code as desired
 - Cleaned responses
 - Feature: Editable Text Interface
